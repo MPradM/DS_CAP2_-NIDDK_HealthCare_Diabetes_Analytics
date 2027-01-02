@@ -1,3 +1,5 @@
+[![How it works](https://www.gitskins.com/api/badge/diagram?repo=MPradM/DS_CAP2_-NIDDK_HealthCare_Diabetes_Analytics)](https://www.gitskins.com/MPradM/DS_CAP2_-NIDDK_HealthCare_Diabetes_Analytics)
+
 # DS_CAP2_NIDDK_HealthCare_Diabetes_Analytics
 
 DS_CAP2: End-to-end data science capstone combining Python clinical EDA, feature engineering, ML/DL modeling, calibration, explainability, and subgroup fairness auditing (Notebooks 1–5) with Tableau Public dashboards (`DB1`–`DB3`) and a guided story (`NIDDK_Diabetes_Analytics_Overview`). NIDDK clinical healthcare & diabetes risk analytics modeling on `diabetes.csv`. Includes leakage-free preprocessing, zero-as-missing imputation, stratified CV, KNN/ML/DL comparison, ROC/AUC & sensitivity-calibrated classification evaluation, and Tableau BI reporting under CRISP-DM and TDSP standards.
