@@ -1,0 +1,28 @@
+{
+  "notebook": "02_clinical_eda_and_risk_profiling.ipynb",
+  "source_anchor": "../data/interim/01_handoff_anchor.json",
+  "train_rows": 614,
+  "zero_as_missing_cols": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "top_outcome_corr": {
+    "Glucose": 0.515,
+    "Insulin": 0.351,
+    "BMI": 0.331,
+    "SkinThickness": 0.28,
+    "Age": 0.241
+  },
+  "artifacts": {
+    "outcome_balance_train": "../outputs/tables/02_outcome_balance_train.csv",
+    "descriptive_stats_train_masked": "../outputs/tables/02_descriptive_stats_train_masked.csv",
+    "correlation_matrix_train_masked": "../outputs/tables/02_correlation_matrix_train_masked.csv",
+    "outcome_balance_plot": "../outputs/figures/02_outcome_balance_train.png",
+    "histograms_raw_vs_masked": "../outputs/figures/02_histograms_raw_vs_masked.png",
+    "pairwise_scatter_grid": "../outputs/figures/02_pairwise_scatter_grid.png",
+    "correlation_heatmap": "../outputs/figures/02_correlation_heatmap_train_masked.png"
+  }
+}

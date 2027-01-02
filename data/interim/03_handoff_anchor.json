@@ -1,0 +1,40 @@
+{
+  "notebook": "03_feature_engineering_and_imputation.ipynb",
+  "source_anchor": "../data/interim/02_handoff_anchor.json",
+  "selected_imputer": "MedianImputer",
+  "train_rows": 614,
+  "test_rows": 154,
+  "base_features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "flag_features": [
+    "Glucose_was_missing",
+    "BloodPressure_was_missing",
+    "SkinThickness_was_missing",
+    "Insulin_was_missing",
+    "BMI_was_missing"
+  ],
+  "engineered_numeric": [
+    "glucose_bmi_ratio"
+  ],
+  "engineered_categorical": [
+    "age_bracket",
+    "bmi_band",
+    "glucose_band"
+  ],
+  "target_col": "Outcome",
+  "artifacts": {
+    "train_features_nb3": "../data/processed/train_features_nb3.csv",
+    "test_features_nb3": "../data/processed/test_features_nb3.csv",
+    "imputation_benchmark_cv": "../outputs/tables/03_imputation_benchmark_cv.csv",
+    "age_bracket_profile_train": "../outputs/tables/03_age_bracket_profile_train.csv",
+    "imputation_benchmark_plot": "../outputs/figures/03_imputation_benchmark_cv.png"
+  }
+}

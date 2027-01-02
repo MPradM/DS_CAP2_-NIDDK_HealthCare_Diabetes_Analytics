@@ -1,0 +1,48 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & packaging
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter / VS Code
+.ipynb_checkpoints/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# OS & MS Office temp files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Raw data & model binaries (keep curated anchors, tables, reports, and exports)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+!data/interim/*_handoff_anchor.json
+data/processed/*.csv
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# Keep curated Tableau imports, reports, tables, and exports
+!data/TableauWD_imports/
+!outputs/reports/
+!outputs/tables/
+!outputs/TableauWD_exports/
+
+# Tableau temporary / lock / backup files
+*.tmp
+TableauTemp/

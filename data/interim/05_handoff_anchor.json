@@ -1,0 +1,18 @@
+{
+  "notebook": "05_calibration_explainability_fairness.ipynb",
+  "source_anchor": "../data/interim/04_handoff_anchor.json",
+  "champion_model": "RandomForest",
+  "youden_threshold": 0.5499,
+  "screen80_threshold": 0.0248,
+  "test_rows": 154,
+  "artifacts": {
+    "scored_predictions_nb5": "../data/processed/scored_predictions_nb5.csv",
+    "calibration_summary": "../outputs/tables/05_calibration_summary.csv",
+    "threshold_policy_comparison": "../outputs/tables/05_threshold_policy_comparison.csv",
+    "permutation_feature_importance": "../outputs/tables/05_permutation_feature_importance.csv",
+    "subgroup_fairness_audit": "../outputs/tables/05_subgroup_fairness_audit.csv",
+    "reliability_curves": "../outputs/figures/05_reliability_curves.png",
+    "feature_importance_plot": "../outputs/figures/05_permutation_feature_importance.png",
+    "tableau_full_clean": "../data/TableauWD_imports/diabetes_full_clean_nb5.csv"
+  }
+}

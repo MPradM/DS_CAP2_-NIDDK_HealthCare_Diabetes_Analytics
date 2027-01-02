@@ -1,0 +1,4 @@
+imputer,cv_roc_auc_mean,cv_roc_auc_std,cv_pr_auc_mean,cv_f1_mean,cv_recall_mean
+MedianImputer,0.8385,0.0233,0.7463,0.665,0.5981
+KNNImputer_k5,0.8383,0.0231,0.7468,0.6558,0.5888
+IterativeImputer,0.8383,0.0239,0.7469,0.6613,0.5981

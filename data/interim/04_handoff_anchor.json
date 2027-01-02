@@ -1,0 +1,33 @@
+{
+  "notebook": "04_classification_ml_dl_models.ipynb",
+  "source_anchor": "../data/interim/03_handoff_anchor.json",
+  "cv_strategy": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "knn_best_k": 19,
+  "best_model": "LogReg_Balanced",
+  "best_model_cv_roc_auc": 0.8396,
+  "best_model_test_roc_auc": 0.8219,
+  "feature_cols": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Glucose_was_missing",
+    "BloodPressure_was_missing",
+    "SkinThickness_was_missing",
+    "Insulin_was_missing",
+    "BMI_was_missing",
+    "glucose_bmi_ratio"
+  ],
+  "target_col": "Outcome",
+  "artifacts": {
+    "champion_model": "../models/04_champion_model.joblib",
+    "knn_k_sweep_cv": "../outputs/tables/04_knn_k_sweep_cv.csv",
+    "model_comparison_cv_test": "../outputs/tables/04_model_comparison_cv_test.csv",
+    "knn_k_sweep_plot": "../outputs/figures/04_knn_k_sweep_cv.png",
+    "roc_curves_plot": "../outputs/figures/04_roc_curves_comparison.png"
+  }
+}

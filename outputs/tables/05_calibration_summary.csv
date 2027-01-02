@@ -1,0 +1,4 @@
+model,test_roc_auc,test_pr_auc,brier_score
+RandomForest,0.825,0.7258,0.1672
+LogReg_Balanced,0.8219,0.6956,0.1779
+KNN_k11,0.7775,0.6433,0.1801

@@ -1,0 +1,4 @@
+policy,threshold,sensitivity_recall,specificity,precision,f1,tp,fp,tn,fn
+Default (0.50),0.5,0.7778,0.73,0.6087,0.6829,42,27,73,12
+Youden's J Optimal,0.55,0.7593,0.79,0.6613,0.7069,41,21,79,13
+Screening (Recall>=0.80),0.025,1.0,0.0,0.3506,0.5192,54,100,0,0

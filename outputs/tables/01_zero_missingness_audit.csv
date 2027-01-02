@@ -1,0 +1,10 @@
+column,dtype,explicit_nulls,zero_count,zero_pct,zero_means_missing,nonzero_min,nonzero_median,max_val,treatment_rule
+Pregnancies,int64,0,111,14.45,False,1.0,4.0,17.0,keep_literal_value
+Glucose,int64,0,5,0.65,True,44.0,117.0,199.0,replace_0_with_NaN_and_impute_in_train_fold
+BloodPressure,int64,0,35,4.56,True,24.0,72.0,122.0,replace_0_with_NaN_and_impute_in_train_fold
+SkinThickness,int64,0,227,29.56,True,7.0,29.0,99.0,replace_0_with_NaN_and_impute_in_train_fold
+Insulin,int64,0,374,48.7,True,14.0,125.0,846.0,replace_0_with_NaN_and_impute_in_train_fold
+BMI,float64,0,11,1.43,True,18.2,32.3,67.1,replace_0_with_NaN_and_impute_in_train_fold
+DiabetesPedigreeFunction,float64,0,0,0.0,False,0.078,0.3725,2.42,keep_literal_value
+Age,int64,0,0,0.0,False,21.0,29.0,81.0,keep_literal_value
+Outcome,int64,0,500,65.1,False,1.0,1.0,1.0,keep_literal_value
